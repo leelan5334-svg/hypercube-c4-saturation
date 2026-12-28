@@ -1,0 +1,7 @@
+cff-version: "1.2.0"
+message: "Please credit hypercube-c4-saturation, link to https://github.com/leelan5334-svg/hypercube-c4-saturation and indicate whether you made changes. See ATTRIBUTION.md for examples."
+type: "software"
+title: "超立方体的四环饱和数 (hypercube-c4-saturation)"
+authors: [{"name": "hypercube-c4-saturation"}]
+repository-code: "https://github.com/leelan5334-svg/hypercube-c4-saturation"
+url: "https://github.com/leelan5334-svg/hypercube-c4-saturation"
