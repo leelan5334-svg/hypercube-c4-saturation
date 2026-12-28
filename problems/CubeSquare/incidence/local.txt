@@ -1,0 +1,7 @@
+Table file SHA-256 c1f1d5cccb309696d4f416a49f793fe9877f43ea1a6a9e5ec8a21e92e4f4076a.
+PASS. Checked all eight index sets, integrality and all squared norm bounds.
+PASS. All 2902 square-free labelled edge sets among 4096 masks, and all 1375665 legal vertex assignments.
+Assignments by edge count {0: 6561, 1: 34992, 2: 101088, 3: 201600, 4: 294912, 5: 320256, 6: 249856, 7: 129024, 8: 35328, 9: 2048}.
+PASS. All scores nonnegative in units of 1/1800000000. Minimum with an active vertex 1351116, for (0, (0, 0, 0, 0, 0, 0, 0, 2)).
+Minimum with at least one present edge 2823118.
+Every vertex state is independent unless an edge forces activity. No reduction by cube automorphisms.

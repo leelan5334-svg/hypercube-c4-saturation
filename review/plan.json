@@ -1,0 +1,27 @@
+{
+  "commands": [
+    "tools/prove.py",
+    "tools/flags.py",
+    "tools/sharp.py",
+    "tools/incidence.py",
+    "tools/incidence_statement.py"
+  ],
+  "imports": [
+    "CubeIncidence.Answer"
+  ],
+  "extra_paths": [
+    "problems/CubeSquare/.build/incidence",
+    "problems/CubeSquare/.build/sharp",
+    "problems/CubeSquare/.build/flags"
+  ],
+  "backend": "prove",
+  "dependency_env": [],
+  "count": 197,
+  "checkers": [
+    "nanoda_bin",
+    "leanchecker",
+    "leanchecker-paranoid",
+    "lean4lean"
+  ],
+  "bounded": true
+}

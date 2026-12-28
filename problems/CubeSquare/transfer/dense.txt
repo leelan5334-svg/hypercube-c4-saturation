@@ -1,0 +1,15 @@
+Weights SHA-256 9cf1f6084991e1867bdd70a850cfb9aaf9777040beb3da8e201502ee3d208efb.
+g = 205379/50000, alpha = 38/25, beta = 1/2.
+PASS. 8 lines, exact norm cap 12. Maximum squared norm 250641509687733/25000000000000.
+PASS. Continuous envelope at all 30 distinct endpoints and crossings. Smallest squared-test slack 3887703195034878838719/156250000000000000000000000 at f=20582416177/4540000000000.
+PASS. Checked 2902 labelled square-free cube graphs and 1375665 admissible vertex labellings for every line.
+By edge count [6561, 34992, 101088, 201600, 294912, 320256, 249856, 129024, 35328, 2048, 0, 0, 0]. Total inequalities checked 11005320.
+Nonempty-support minima in units of 1/200000000000000.
+Line 1: 3600012 at (2029, (2, 2, 2, 1, 1, 2, 2, 2)).
+Line 2: 3600012 at (2029, (2, 2, 2, 1, 1, 2, 2, 2)).
+Line 3: 3600012 at (2029, (2, 2, 2, 1, 1, 2, 2, 2)).
+Line 4: 3600012 at (2029, (2, 2, 2, 1, 1, 2, 2, 2)).
+Line 5: 3600012 at (2029, (2, 2, 2, 1, 1, 2, 2, 2)).
+Line 6: 3600012 at (2029, (2, 2, 2, 1, 1, 2, 2, 2)).
+Line 7: 3600012 at (2029, (2, 2, 2, 1, 1, 2, 2, 2)).
+Line 8: 3600008 at (2029, (1, 1, 1, 1, 1, 2, 1, 2)).

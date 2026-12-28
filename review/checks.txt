@@ -1,0 +1,29 @@
+Reverification started 2026-12-28 UTC. Status lines extracted from the complete run.
+Phase A: standalone compile and export inspection (--replay none). See standalone-replay.txt for the subsequent four-checker replay of this exact file.
+Building tools/prove.py
+PASS. Rebuilt 28 modules and audited 89 declarations.
+Building tools/flags.py
+PASS. Rebuilt 10 modules and audited 31 declarations.
+Building tools/sharp.py
+PASS. Rebuilt 11 modules and audited 36 declarations.
+Building tools/incidence.py
+PASS. Rebuilt 15 modules and audited 41 declarations.
+Building tools/incidence_statement.py
+Exported roots 197. Every root is a theorem with a proof.
+Export format 3.1.0. Lean 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9.
+Export 91ad0477e8b5a82a615502ed2f0b23738d134dcf6922292caf1d8a3973c871e9 (SHA-256), 159300820 bytes, 2980108 records.
+Counts including dependencies {'axiom': 3, 'ctors': 745, 'def': 6739, 'opaque': 2, 'quot': 4, 'recs': 662, 'thm': 21567, 'types': 660}.
+Axioms in export: Classical.choice, Quot.sound, propext.
+PASS CubeSquare. 197 theorem roots. 0 proof checkers completed.
+
+Separate run: four-checker replay from another clean extraction with the same export hash.
+Exported roots 197. Every root is a theorem with a proof.
+Export format 3.1.0. Lean 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9.
+Export 91ad0477e8b5a82a615502ed2f0b23738d134dcf6922292caf1d8a3973c871e9 (SHA-256), 159300820 bytes, 2980108 records.
+Counts including dependencies {'axiom': 3, 'ctors': 745, 'def': 6739, 'opaque': 2, 'quot': 4, 'recs': 662, 'thm': 21567, 'types': 660}.
+Axioms in export: Classical.choice, Quot.sound, propext.
+PASS nanoda_bin, exit 0, 422.8 s, one worker, peak sample 568 MiB. Binary SHA-256 a76bed8bc1091842ea7f85996464687ca3945edc6f8194237bf6963503d2d31b.
+PASS leanchecker, exit 0, 450.5 s, one worker, peak sample 561 MiB. Binary SHA-256 51f6b4098bb0d5b4a4de5c5f8501fac0c53d7236137b3f32d56b7e2717d05853.
+PASS leanchecker-paranoid, exit 0, 538.1 s, one worker, peak sample 685 MiB. Binary SHA-256 982581199b1b464b227d78eabcd3ff840aa365a15b264afc9a87448eb2b46c37.
+PASS lean4lean, exit 0, 869.4 s, one worker, peak sample 530 MiB. Binary SHA-256 fd62cbb629b07e0b6a41d1fca2b3fcdfeb69ee6f69055ec891bb0842396011df.
+PASS. All selected checks completed.

@@ -1,0 +1,3 @@
+PASS. Six saturated graphs, 48 degree cutoffs, 13 with both colours, 1222 served orientations.
+PASS. Endpoint colouring, availability, width, diagonal charges, aggregate signs and finite estimate.
+PASS. Polynomial, d >= 310 cutoff, strengthened rate 20253349/5000000 and d+468 denominator checked.

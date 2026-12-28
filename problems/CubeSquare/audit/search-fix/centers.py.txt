@@ -1,0 +1,136 @@
+from sdp import *
+from itertools import product
+from collections import Counter, defaultdict
+from functools import lru_cache
+def eidx(x,i):return EDGES.index((x&~i,i))
+@lru_cache(None)
+def perms():
+    out=[]
+    for vs,es in syms():
+        V=[encode(vs[t] for t in range(8) if v>>t&1) for v in range(256)]
+        E=[encode(es[t] for t in range(12) if v>>t&1) for v in range(4096)]
+        out.append((V,E))
+    return out
+FACES3=[((x,x^i,x^j,x^i^j), (eidx(x,i),eidx(x^j,i),eidx(x,j),eidx(x^i,j)))
+        for i,j in combinations(DIR,2) for x in (0,7^i^j)]
+eid={(x,i|j):t for t,(C,es) in enumerate(FACES3) for x in C for i,j in [(C[0]^C[1],C[0]^C[2])]}
+def candidates(typed=1,restrict=1,all_low=False):
+    plist=perms()
+    for h in range(256):
+        if h!=min(v[h] for v,e in plist):continue
+        aut=[(v,e) for v,e in plist if v[h]==h]
+        H=tuple(h>>j&1 for j in range(8))
+        allowed=encode(t for t,(x,i) in enumerate(EDGES) if H[x] or H[x^i])
+        for g in range(4096):
+            if g&~allowed:continue
+            if any(e[g]<g for v,e in aut):continue
+            if any(all((g>>k&1) for k in es) for X,es in FACES3):continue
+            d=[sum(i for i in DIR if g>>eidx(x,i)&1) for x in range(8)]
+            low=[x for x in range(8) if (d[x] or all_low) and not H[x]]
+            hl=sum(d[x].bit_count() for x in low)
+            poss=[]
+            for p,(V,es) in enumerate(FACES3):
+                E=[t for t in es if g>>t&1]
+                if len(E)!=3:continue
+                miss=next(t for t in es if not g>>t&1);y,i=EDGES[miss]
+                if not H[y] and not H[y^i] and sum(H[x] for x in V)==2:
+                    poss.append((p,miss,y,y^i))
+            opts=[]
+            for mask in range(1<<len(poss)):
+                chosen=[p for t,p in enumerate(poss) if mask>>t&1]
+                if len(set(q[1] for q in chosen))<len(chosen):continue
+                opts.append((encode(p for p,f,y,z in chosen),chosen))
+            for b in range(1<<(len(low) if typed else 0)):
+                red=encode(x for t,x in enumerate(low) if b>>t&1)
+                if restrict and any(d[x]==7 and red>>x&1 for x in low):continue
+                if any(e[g]==g and v[red]<red for v,e in aut):continue
+                R=tuple((red>>x)&1 for x in range(8))
+                r=sum(d[x].bit_count() for x in low if R[x])
+                for mask,chosen in opts:
+                    a=sum(R[y]+R[z] for p,f,y,z in chosen)
+                    yield H,d,R,mask,(g.bit_count(),hl,r,len(chosen),a),(h,g,red,mask)
+def root_data(H,d,R,m,x,i,mode=1):
+    y=x^i
+    if not H[x]:return
+    r=int(bool(d[x]&i))
+    if H[y]:t=0 if r else 1
+    elif r:t=2+R[y]
+    else:t=4
+    flags=[]
+    for j in DIR:
+        if i==j:continue
+        a,b=x^j,y^j
+        u,v,o=int(bool(d[x]&j)),int(bool(d[y]&j)),int(bool(d[a]&i))
+        if not (r or u or v or o):return t,None,0.0
+        yes=m>>eid[x,i|j]&1
+        if mode==0:f=(u,v,o,H[a],H[b],yes)
+        elif mode==1:f=(u,v,o,H[a],H[b],yes,R[a]*u,R[b]*v)
+        elif mode==2:f=(u,v,o,H[a],H[b],yes,R[a],R[b])
+        elif mode==3:
+            f= (u*H[a],v*H[b],o*H[a]*H[b],yes,R[a]*yes,R[b]*yes) if H[y] else (u*H[a],o*H[a],yes,R[b]*yes)
+        elif mode==4:
+            f=(u,v,o,H[a],H[b],yes,R[a]*yes,R[b]*yes)
+        elif mode==5:
+            f= (u*H[a],v*H[b],o*H[a]*H[b],yes,R[a]*yes,R[b]*yes) if H[y] else (u,H[a],o*H[a],yes,R[b]*yes)
+        flags.append(f)
+    return t,flags,(.5 if H[y] else 1)
+def make(typed=1,mode=1):
+    codes=[{} for _ in range(5)]
+    rows=[[] for _ in codes];stat=[];meta=[]
+    for H,d,R,m,z,tag in candidates(typed,all_low=mode==2):
+        ix=len(stat);stat.append(z);meta.append(tag)
+        for x in range(8):
+            if not H[x]:continue
+            for i in DIR:
+                t,fl,wt=root_data(H,d,R,m,x,i,mode)
+                # A missing root with an empty incident face has the zero
+                # vector on that side. Thus a wholly empty cube scores zero
+                # for every high set. Keep every edge mask, including zero.
+                if fl is None:continue
+                c=codes[t]
+                a,b=sorted(c.setdefault(f,len(c)) for f in fl)
+                rows[t].append((ix,b*(b+1)//2+a,wt if a==b else wt*.5**.5))
+    mats=[]
+    for c,r in zip(codes,rows):
+        if not c:continue
+        i,j,v=zip(*r)
+        mats.append((len(c),sp.coo_matrix((v,(i,j)),shape=(len(stat),codedim(len(c)))).tocsr()))
+    empty_rows=np.flatnonzero(np.array(stat)[:,0]==0)
+    assert len(empty_rows)>0 and all(M[empty_rows].nnz==0 for _,M in mats)
+    return np.array(stat),np.array(meta),codes,mats
+def run(typed=1,mode=3,lim=40,tol=5e-6):
+    typed=int(typed);mode=int(mode)
+    t0=perf_counter()
+    st,meta,codes,mats=make(typed,mode)
+    print('dimensions',len(st),[len(c) for c in codes],round(perf_counter()-t0,2),flush=True)
+    M,P,R,S,T=st.T.astype(float)
+    lhs=np.column_stack([S,T-R,(P-R)-1.5*(2*S-T)]) if typed else S[:,None]
+    rhs=M
+    joint=sp.hstack([sp.csr_matrix(lhs),*[b for n,b in mats]],format='csr')
+    rng=np.random.default_rng(8)
+    active=np.zeros(len(st),bool);active[rng.choice(len(st),min(800,len(st)),replace=False)]=True
+    bestscore=M-4*S
+    active[np.unique(meta[:,0]*4096+meta[:,1],return_index=True)[1]]=True
+    active[np.unique((meta[:,0]*4096+meta[:,1])[::-1],return_index=True)[1]*(-1)-1]=True
+    if len(st)<=2000:active[:]=True
+    print('setup',joint.shape,np.count_nonzero(active),round(perf_counter()-t0,2),flush=True)
+    lb=[(0,10)]+([(0,4),(0,1)] if typed else [])
+    for it in range(int(lim)):
+        ix=np.flatnonzero(active)
+        lp,x,PP,w=conelp([(n,y[ix]) for n,y in mats],lhs[ix],rhs[ix],np.r_[1.,np.zeros(len(lb)-1)],lb,[],
+                   dict(tol_gap_rel=2e-7,tol_feas=2e-7,tol_gap_abs=2e-7))
+        z=np.r_[x,*[svec(v) for v in PP]]
+        cost=rhs-joint@z
+        neg=np.flatnonzero(cost<-tol);worst=cost.min()
+        if it%2==0 or not len(neg):
+            print(it,str(lp.status),np.round(x[:3],7),len(ix),len(neg),round(worst,7),round(perf_counter()-t0,2),flush=True)
+        if not len(neg) or str(lp.status) not in ('Solved','AlmostSolved'):break
+        nadd=min(len(neg),180)
+        take=neg[np.argpartition(cost[neg],nadd-1)[:nadd]]
+        if len(ix)>2400:
+            active[ix]=w>1e-7
+            active[ix[np.argpartition(cost[ix],550)[:550]]]=True
+        active[take]=True
+    print('final',mode,round(x[0],9),'K',round(w@P[ix],6),'k2',round(w@R[ix]/2,5),'norm',round(w@S[ix],5),flush=True)
+    np.savez(folder/f'cent-v2-{typed}-{mode}.npz',ix=ix,x=x,w=w,meta=meta[ix],cost=cost,**{f'X{k}':v for k,v in enumerate(PP)})
+if __name__=='__main__':run(*map(float,sys.argv[1:]))

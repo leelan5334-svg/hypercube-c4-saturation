@@ -1,0 +1,60 @@
+Lean 4.36.0 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9.
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842. All dependency pins matched.
+Empty initial extension directory. The earlier proofs are built separately.
+CubeIncidence/Types.lean  sha256 cdefa203628a0e3da70b5d1251a0961bcee3e013fe0a1bf307c971f4e4d404ff
+CubeIncidence/Tables.lean  sha256 a092d97a51553bbfb7ed29a4546590b5c5d82f4c9163a668010eaf6a5c834cdb
+CubeIncidence/Entries.lean  sha256 6c35c418e8b13c0caa928ad05b12203dfabe7d29c712b4e8e12c8b375e23cca3
+'CubeSquare.Incidence.checked' depends on axioms: [propext]
+'CubeSquare.Incidence.cell_eq' depends on axioms: [propext]
+'CubeSquare.Incidence.lower' depends on axioms: [propext]
+CubeIncidence/Cube.lean  sha256 e92e73210413966928a0de67bf77c238f860bfcf4a83eab82834866f71bf1bdd
+CubeIncidence/Symmetry.lean  sha256 7829ef7a610062fdf5bad6f81be0406ee017d2de2d82b8a8f8d90ff03f1c244d
+'CubeSquare.Incidence.bad_rot' depends on axioms: [propext]
+'CubeSquare.Incidence.bad_rev' depends on axioms: [propext, Quot.sound]
+'CubeSquare.Incidence.bad_swap' depends on axioms: [propext, Quot.sound]
+'CubeSquare.Incidence.bad_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeIncidence/Rank.lean  sha256 feb37825a56d78e46295aafd1dd8880bfa3767e567be5ab9344fbca68ba10ba0
+'CubeSquare.Incidence.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeIncidence/Enumerate.lean  sha256 26399363b29126673b64be6b3c5b682f12596338b8700142e08b68afa18eccac
+'CubeSquare.Incidence.every_batch' depends on axioms: [propext]
+'CubeSquare.Incidence.local_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeIncidence/Faces.lean  sha256 d12d44a9f611f6eccffe9764ae32adc283c63a8cbda38d861ac573100190df4f
+'CubeSquare.Incidence.Layer.front' depends on axioms: [propext, Quot.sound]
+'CubeSquare.Incidence.Layer.uprights' depends on axioms: [propext, Quot.sound]
+CubeIncidence/Trace.lean  sha256 e189dc0e488d62ed8e9cad949e7eddcf2aeb99f4c0fbcc91fb3b801c0965cf3e
+'CubeSquare.Incidence.Layer.front_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Incidence.Layer.grouped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Incidence.Layer.global_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeIncidence/Diagonal.lean  sha256 a2d4e117843aed57a39c035066cb531d4aa50b8ce041a59e4e42f013ccf5b869
+'CubeSquare.Incidence.Layer.charge_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Incidence.Layer.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeIncidence/Quadratic.lean  sha256 abb26f8db93a3fce81f467c1e5dfa5c873e4a8fdd0dd43222a0450973bf62b8f
+'CubeSquare.Incidence.sqsum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Incidence.sum_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Incidence.poly_fee' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Incidence.Layer.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeIncidence/Marked.lean  sha256 65076e6abfe78bccbf428590cec73c5e44d51810a8fcc6684fee6873bdefd04b
+'CubeSquare.Incidence.sum_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Incidence.sum_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Incidence.width_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Incidence.middle_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeIncidence/Weights.lean  sha256 f9556593a79d24cc64f58d58ef1cd18af0971dbf4fc52e72148057577924fc12
+'CubeSquare.Incidence.vertex_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Incidence.total_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Incidence.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeIncidence/Bounds.lean  sha256 054eb756f93783d3fb3628ccc83ea263daa0fccf5bdb5d1fc2a8447679aa03e8
+'CubeSquare.Incidence.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Incidence.high_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Incidence.discard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Incidence.graph_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeIncidence/Answer.lean  sha256 fe03e602394a1bb7abc6aefc650326f4d0ca29568107723fe110c92c072d4c49
+'CubeSquare.Incidence.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Incidence.above405' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Incidence.best_of_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Incidence.fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Incidence.error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Incidence.asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Incidence.band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Incidence.all_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Incidence.limit_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. Rebuilt 15 modules and audited 41 declarations.

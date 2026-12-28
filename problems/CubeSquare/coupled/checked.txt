@@ -1,0 +1,11 @@
+Two three-cube inequalities. Integer arithmetic, all labelled graphs and all vertex labels.
+Weights SHA-256 16808a0a46e43a5b61eb63f5f86fd38c544d08f9def2f7a10b78b47b60e906b4.
+g = 5093/1250, alpha = 817/1000, beta = 401/1000.
+Projected cube. Checked 1375665 labelled cases over all 2902 square-free edge masks.
+By edge count {0: 6561, 1: 34992, 2: 101088, 3: 201600, 4: 294912, 5: 320256, 6: 249856, 7: 129024, 8: 35328, 9: 2048}.
+Smallest nontrivial score, in units of 1/2000000000000, is 80363868 at ((0, 0, 0, 0, 0, 0, 0, 1), 0, 0).
+Minimum additional score per projected edge 115854421/3000000000000, attained at ((1, 2, 2, 2, 2, 2, 2, 1), 3767).
+Raw cube. Checked 2595622 labelled cases over all 2902 square-free edge masks.
+By edge count {0: 6561, 1: 43740, 2: 149202, 3: 335916, 4: 541017, 5: 635592, 6: 526372, 7: 279636, 8: 74250, 9: 3336}.
+Smallest nontrivial score, in units of 1/2000000000000, is 116359681 at ((0, 0, 0, 0, 0, 2, 2, 0), 3072, 0).
+PASS. All 13 vector blocks, norms, prices and both local inequalities.

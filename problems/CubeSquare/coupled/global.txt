@@ -1,0 +1,4 @@
+PASS. d >= 1300, diagonal costs, removal, quadratic discriminant -160323/31250, and g=12223315854421/3000000000000.
+First integer dimensions from this bound alone for 4, 4.05, 4.07, 4.074: [1399, 4372, 24315, 246557].
+PASS. 30 graph/cut/deletion tests, 128 retained detour orientations, 396 removed non-low edges, 4 tests with both colours.
+PASS. Projection labels, marked faces, cube multiplicities, price cancellation, signs and degree costs.

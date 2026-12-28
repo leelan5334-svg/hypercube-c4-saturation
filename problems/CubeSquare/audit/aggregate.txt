@@ -1,0 +1,5 @@
+PASS. All 65536 high sets on Q4. The 202 closed sets are exactly the separated subcube packings. By size {0: 1, 1: 16, 2: 72, 3: 64, 4: 40, 8: 8, 16: 1}.
+PASS. All 74 saturated Q3 graphs, edge counts {8: 66, 9: 8}, every one of 256 high-vertex sets and every 2- and 3-face.
+PASS. 52 further graph/cutoff checks on Q4 to Q7, all face dimensions from 2 upward, 720 growth rounds.
+Totals {'bad': 65451, 'faces': 166908, 'good': 101457, 'layers': 6192, 'pairs': 18996, 'paths': 10808, 'served_on_good': 6341}.
+PASS. Missing-edge witnesses, both colour totals, normal directions, component sizes, projected supports, middle-edge capacities and face multiplicities.

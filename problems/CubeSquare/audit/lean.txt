@@ -1,0 +1,28 @@
+Lean 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9. Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842.
+PASS. Starter SHA-256 and all 16 rational line coefficients match.
+Fresh directory. Only pinned package objects retained. No local proof object reused.
+CubeSquare.lean SHA-256 3f2ff7b74c8e0404b80b3fc2cf2b11135a7c303f62de89476e5d31bcf7339855.
+CubeSquare/Faces.lean SHA-256 5a047ec635b12e82f820d873616175ef11c33e1626e0395c5dbcf6ca8a8b8119.
+Geometry.lean SHA-256 e8afa2e44f8f7d74eb87906b723b762323f33419ab3087084ab42e5488118fae.
+'CubeAudit.corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeAudit.same_directions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeAudit.component' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeAudit.fill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeAudit.exact_component' depends on axioms: [propext, Classical.choice, Quot.sound]
+Counts.lean SHA-256 cf156dbc82808bf0d0d66761d2d508a07196da858decc7a6464bfeca4fe55edd.
+'CubeAudit.meet_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeAudit.rare_round' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeAudit.neighbour_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeAudit.lift_component' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeAudit.removal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeAudit.cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Algebra.lean SHA-256 08f0e8c3b6b7e08bcd0974025fc904423ce23bef91a38688991293384f6e31cd.
+'CubeAudit.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeAudit.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeAudit.raw_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeAudit.from_three_face_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeAudit.sampling_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeAudit.quantitative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeAudit.finite_finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeAudit.thresholds' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. 19 structural and algebraic declarations. No claim of a complete formal proof of the 4.10758 result.

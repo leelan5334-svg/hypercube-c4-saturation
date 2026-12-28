@@ -1,0 +1,121 @@
+Lean 4.36.0 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9.
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842. All dependency pins matched.
+Empty initial build directory. All local Lean modules compiled in order.
+CubeSquare.lean  sha256 3f2ff7b74c8e0404b80b3fc2cf2b11135a7c303f62de89476e5d31bcf7339855
+'CubeSquare.saturated_of_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeSquare/Faces.lean  sha256 5a047ec635b12e82f820d873616175ef11c33e1626e0395c5dbcf6ca8a8b8119
+'CubeSquare.host_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.free_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.complete_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.sum_axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeSquare/Frame.lean  sha256 3f20680e17ff011a5f4c933adc37bb8cc7b7bea2be5a9ca22b467995c7a8382a
+'CubeSquare.Frame.center_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Frame.pair_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeSquare/Parity.lean  sha256 bdf443a3e4ea8a6bbd8b1c4b52cbebb89d9f7c5df7ece2af3d0d1b76fa656c99
+'CubeSquare.Frame.painting_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Frame.Painting.active_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeSquare/Seed.lean  sha256 82aa75a352b3fad0fe09db8a37ffb79934cd75058456becbc2233aa311b34f5e
+'CubeSquare.Frame.Painting.seed_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Frame.Painting.seed_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Frame.Painting.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Frame.Painting.plain_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeSquare/Repairs.lean  sha256 f69726b56483248ebccc4d6d69d0396a9f02200bdfeefa9e82a76af64cd13130
+'CubeSquare.Frame.Painting.corner_multi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Frame.Painting.extras_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeSquare/Ledger.lean  sha256 570e79b576b3a4e588f136059401d0eff18bdc2e61240071a3223b80c3eccea7
+'CubeSquare.Frame.Painting.raw_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Frame.overlap_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Frame.Painting.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Frame.Painting.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeSquare/Perfect.lean  sha256 60bac90695e7ca8d17560faffe092f4d224c7369f0660b30ca49067ee1836b65
+'CubeSquare.Binary.effect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Binary.exists_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeSquare/Bound.lean  sha256 56cab91c3658e8fbc894782500f4941d41487b82c36faf9d88b7e3168a014f48
+'CubeSquare.Frame.direct_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Frame.finite_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.prescribed' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeSquare/Upper.lean  sha256 ea522bbba45dd790015dfd78693f931866796afbc552922e65f53edb73eddfd4
+'CubeSquare.scale_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.scaled_construction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.explicit_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.construction_solved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.equal_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeSquare/Detour.lean  sha256 8ec9a89b863e80bf1d8ba39aab792ee63a26f3c7d884e9855e33e7f8c6023fcf
+'CubeSquare.paths_of_saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.missing_detour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.saturated_iff_detours' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeSquare/Cut.lean  sha256 52e93ac5cbbacaa8ff9698deab3b62719e373b191fbfc4a74481761746f925b5
+'CubeSquare.Flow.sum_k' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Flow.high_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Flow.cut_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeSquare/Choice.lean  sha256 8dd7d817794ee144bcc93d6e307dbaca5dbc832713de908df1b7436726aae2fe
+'CubeSquare.Flow.Chosen.back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Flow.Chosen.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Flow.total_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Flow.W_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Flow.A_le_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeSquare/Loss.lean  sha256 2076e76de7261eb18dbf17453796af8adca5ffb9c35dc4e5da21f13a377c55a9
+'CubeSquare.Flow.partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Flow.edge_account' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Flow.loss_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeSquare/Wedges.lean  sha256 763046f577924e7b74fe2f4d7f074e792e2ed34e31dcd0d4e4fc6ae719683693
+'CubeSquare.Flow.wedge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Flow.reverse_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Flow.square_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Flow.charge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeSquare/Moments.lean  sha256 e10032661e99c14ea1ef9ea74df8aa4792d8c01c646b3ffeffdb53d7ea5131e1
+'CubeSquare.Flow.vertex_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Flow.integer_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Flow.degree_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Flow.middle_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Flow.aggregate' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeSquare/Lower.lean  sha256 cafc7f2d241a2e376d76ddf5f71ec16456a5ae5cfc0d4922910cbd09841e74fc
+'CubeSquare.Flow.combine_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Flow.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.lower_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.lower_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeSquare/Asymptotic.lean  sha256 eae584fd8aef521acab4368d5d39973b52fd35187ee04bc93d8d82b9fb45651f
+'CubeSquare.is_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.target_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.lower_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.asymptotic_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.limit_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeSquare/Cap.lean  sha256 0d328c0c25100241ff55cb72e45454a693a6e0fd87d6e94f963cb6dd81c223d5
+'CubeSquare.Caps.sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeSquare/Covers.lean  sha256 f728717703cd8fe6ffb3033cc5842b11477fa03fd0a70dd3447b043dbdc5f26c
+'CubeSquare.Frame.Painting.across' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Frame.Painting.repairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Frame.cover_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Frame.balanced_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeSquare/Coupon.lean  sha256 b1ab740b0320d530122ffa78ebb80f52e6f52d9b93da144a1e168ac215754923
+'CubeSquare.Coupon.single_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Coupon.double_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Coupon.average' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeSquare/Mean.lean  sha256 e5ce6bae7847f445555f1e6a7f87a8bc82212bf5ad61301bd5ac2504705822bf
+'CubeSquare.Coupon.low_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Coupon.saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Coupon.density_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeSquare/Matrix.lean  sha256 8c85a3c6ed1a17a2e53b8c2c7a71e9da3ebb11e230c3bcd0d149ddfe7153886a
+'CubeSquare.Coupon.binary_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Coupon.amplify_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Coupon.rich_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeSquare/Columns.lean  sha256 9ce1708ac3d153eeb5661b0eb7c737c296034dd331e0dc1a18efac1871582e87
+'CubeSquare.Coupon.lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Coupon.encode_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Coupon.concatenate' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeSquare/NearbyPowers.lean  sha256 42d3be558a7e54ff9b8165651143e70e37d00142f4176b5fd88784121d47df16
+'CubeSquare.Scales.alphabet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Scales.near' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeSquare/Fit.lean  sha256 ee3a33ba88def47a0d631681a2efce7d56baad5fad8a1729bf6b589ce9dfa3f7
+'CubeSquare.Scales.steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Scales.fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeSquare/Palette.lean  sha256 25eaa848739aaaa8a7871e677affc2cd20cfab17a98622d4ec25b81a87468085
+'CubeSquare.Coupon.ternary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Coupon.pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Coupon.neighbourhoods' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeSquare/Uniform.lean  sha256 e17396699dc3d98763f16b10846d4cb8fb7d914deda62148d5617730c96a374e
+'CubeSquare.Coupon.upper_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.asymptotic_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.all_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. Rebuilt 28 modules and audited 89 declarations.

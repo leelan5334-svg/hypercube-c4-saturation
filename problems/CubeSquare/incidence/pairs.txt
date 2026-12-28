@@ -1,0 +1,5 @@
+PASS. 417 legal labelled four-cycles. 1375665 pairs with admissible matching.
+Cases by total edge count {0: 6561, 1: 34992, 2: 101088, 3: 201600, 4: 294912, 5: 320256, 6: 249856, 7: 129024, 8: 35328, 9: 2048}.
+Minimum nonempty score numerator 1351116 over 1800000000. Witness ((0, 0, 0, 0), (0, 0, 0, 2), (0, 0, 0, 0), (0, 0, 0, 0), (0, 0, 0, 0)).
+PASS. The least score per present edge is exactly 3349/5000000.
+Computed from rational endpoint contributions, both orientations, and raw vector products.

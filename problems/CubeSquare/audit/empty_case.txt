@@ -1,0 +1,11 @@
+Historical failure. All eight vertices high. No retained edges and no marked faces.
+The base price and detour counts vanish. Every one of 12 roots has the same two identical wings.
+A valid price must give a nonnegative score. All 41 diagonal entries in each archived absent-HH block are positive.
+REJECT cent-1-1.npz / X1.npy. Exact score -23282343450159291/9007199254740992 (about -2.584859376560).
+REJECT bridge-3-1-0.npz / X9.npy. Exact score -21836189635958169/36028797018963968 (about -0.606076012598).
+REJECT bridge-3-1-1.npz / X9.npy. Exact score -12130345284613389/18014398509481984 (about -0.673369431582).
+REJECT leaf-3-1-1-1.npz / X9.npy. Exact score -20401509949131741/18014398509481984 (about -1.132511304132).
+REJECT leaf-3-1-1-3.npz / X9.npy. Exact score -20202302670779781/18014398509481984 (about -1.121453078777).
+REJECT fourbridge-1-5.npz / X9.npy. Exact score -25923130527441291/36028797018963968 (about -0.719511409548).
+PASS. Replacement raw certificate scores exactly zero on all 6561 assignments with no edges.
+The weighted transfer proof and relative-degree proof have no high-high absent-root block of this type.

@@ -1,0 +1,18 @@
+"""Test the repaired discovery code. The proof checkers do not call this file."""
+from pathlib import Path
+import numpy as np
+import bridge,price,centers
+P=Path(__file__).parent
+lines=[]
+for label,k in [('primary',bridge),('certificate',price)]:
+    st,meta,mats,A=k.rawdata(1)
+    null=np.flatnonzero(st[:,0]==0)
+    assert len(null)==22 and 255 in meta[null,0] and 0 in meta[null,0]
+    assert all(mat[null].nnz==0 for n,mat in mats) and A[null,1:].nnz==0
+    lines.append(f"{label}: {len(st)} rows, {len(null)} empty-mask vertex orbits, zero dot and nontrivial price coefficients on each. All-low and all-high included.")
+for path in [P/'cent-v2-1-1.npz',P/'bridge-v2-3-1-1.npz']:
+    z=np.load(path)
+    assert z["cost"].min()>=-8e-6
+    lines.append(f"Repaired discovery experiment {path.name}: {z['x'][0]:.9f}, smallest numerical residual {z['cost'].min():.10g}. Discovery only.")
+print(*lines,sep="\n")
+(P.parent/'audit'/'search-v2.txt').write_text("\n".join(lines)+"\n",encoding="utf8")

@@ -1,0 +1,45 @@
+Lean 4.36.0 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9.
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842. All dependency pins matched.
+Empty initial extension directory. The base hypercube proof is built separately.
+CubeFlags/Table.lean  sha256 c243a50fb4608041b9e6bae7575e84fa6170099fc6b887b56d89d15a0ae9ea93
+'CubeSquare.Flags.gram' does not depend on any axioms
+'CubeSquare.Flags.floor_le' does not depend on any axioms
+CubeFlags/Local.lean  sha256 8a4f9d35fb1b76996c96546eae1d420922da33d983970fa646385e4e664c3e91
+'CubeSquare.Flags.all_cubes' does not depend on any axioms
+'CubeSquare.Flags.local_nonnegative' depends on axioms: [propext]
+CubeFlags/Layer.lean  sha256 d7613f83dd0490a2ed85ea65ef98a01608686e8db425cba4afc79f84207eb9d6
+'CubeSquare.Flags.Layer.basic_le' depends on axioms: [propext]
+'CubeSquare.Flags.Layer.valid_here' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Flags.Layer.strip_eq' depends on axioms: [propext, Quot.sound]
+CubeFlags/Global.lean  sha256 2aeb48f5fa4bb70242901faf9ce3f5644a539541ef822139eff65c58ab9cc4b9
+'CubeSquare.Flags.Layer.grouped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Flags.Layer.global_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeFlags/Diagonal.lean  sha256 50d5359651c646afd401675457361ac8f892f69b98609ad6a531d615f598b425
+'CubeSquare.Flags.Layer.fee_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Flags.Layer.score_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeFlags/Quadratic.lean  sha256 4ee8392c836a67236c360302752fc5d2dfbc8c61bba556ecdadd36a1e3c65fdc
+'CubeSquare.Flags.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Flags.missing_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Flags.Layer.edge_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeFlags/Energy.lean  sha256 796053016c22998b48b62129079ed9f6d52f61bf8be92335fccab4a26d48bde9
+'CubeSquare.Flags.bonus_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Flags.Layer.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeFlags/Projection.lean  sha256 371e089bd4a2de201c47e726f7743bcda9213f089806d380bb707a777f914a47
+'CubeSquare.Flags.Carries.core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Flags.full_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Flags.full_bonus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Flags.projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeFlags/Tangents.lean  sha256 4842955fcda85387024ca92b4145f16f83e5c773ad04137315a3bff7ae5e842d
+'CubeSquare.Flags.integer_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Flags.total_reward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Flags.integer_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeFlags/Answer.lean  sha256 87f58766ff13586d91ad33e0f0c3c56368bf1aedde9ecf6d64d4e76183ae9ece
+'CubeSquare.Flags.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Flags.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Flags.fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Flags.error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Flags.asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Flags.band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Flags.all_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Flags.limit_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. Rebuilt 10 modules and audited 31 declarations.

@@ -1,0 +1,5 @@
+PASS. Original problem hash and nine direct Lean type checks matched.
+Host and maximality, finite bounds at d >= 310, 4000, 5000 and 2829800,
+their maximum from d=4000, construction from d=765,
+original ConstructionTarget, and both asymptotic inequalities on the exact minimum.
+No statement here asserts the existence of a limit.

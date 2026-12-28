@@ -1,0 +1,12 @@
+audit/intdata.hpp SHA-256 b8f4a9ada4f6c0023fc95d2f292dabf9a5c1290a9db1fc8ba715616e32ee5bb0.
+audit/cubes.cpp SHA-256 a0aa34cfb59666cc3833ce535aa7b20e4982cbadba2772259821c559332b5cc8.
+relative/weights.json SHA-256 9e61059134127133e2524585b427ee16aeb76ed55869ef640eab3cc461e41e0b.
+transfer/dense.json SHA-256 9cf1f6084991e1867bdd70a850cfb9aaf9777040beb3da8e201502ee3d208efb.
+coupled/weights.json SHA-256 16808a0a46e43a5b61eb63f5f86fd38c544d08f9def2f7a10b78b47b60e906b4.
+PASS. Crown graph enumeration. Square-free graphs 2902, projected 1375665, raw 2595622, uncoloured supports 10487.
+Eight degree-test minima: 3600012 3600012 3600012 3600012 3600012 3600012 3600012 3600008.
+Projected minimum 80363868, raw minimum 116359681, extra per-edge slack after the claimed upgrade 0.
+Relative three-cube minimum in integer units after a ceiling 3999999.
+Histogram 1 12 66 220 489 744 756 468 138 8 0 0 0.
+Histogram 6561 34992 101088 201600 294912 320256 249856 129024 35328 2048 0 0 0.
+Histogram 6561 43740 149202 335916 541017 635592 526372 279636 74250 3336 0 0 0.

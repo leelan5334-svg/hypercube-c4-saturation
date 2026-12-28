@@ -1,0 +1,13 @@
+Exact rational endpoint comparisons at 30 points.
+Only minimizer f = 20582416177/4540000000000 active lines [1, 2]
+g* = 35186472533409/12500000000000 + sqrt(20887505471243/12500000000000)
+4.107589624017735627 <= g* < 4.107589624017735628
+Next smallest checked endpoint starts at 4.107698386500151720
+PASS. The fixed envelope covers 4.10758 but not 4.10759.
+This calculation does not establish an upper bound on the graph invariant.
+Envelope.lean SHA-256 3b6968679b1c86048ef7a27fe512db4b6287499880043d74ae7cbd01f0c67924
+'SharperEnvelope.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharperEnvelope.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharperEnvelope.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+ 
+PASS universal lower envelope, explicit upper obstruction and accounting. Scalar results only.

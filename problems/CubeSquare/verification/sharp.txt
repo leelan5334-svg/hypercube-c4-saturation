@@ -1,0 +1,51 @@
+Lean 4.36.0 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9.
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842. All dependency pins matched.
+Empty initial extension directory. The two earlier proofs are built separately.
+CubeSharp/Remainder.lean  sha256 24b90cc07ef208d65ce88f6fb44f434a3f3788b2d8321a79ab606f6af9a61780
+'CubeSquare.Sharp.exact_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Sharp.short_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Sharp.loss_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeSharp/Slack.lean  sha256 a8ff0498310c661942614b9dc0a23b8c881326bf7380a95e8c101cb0d7e23101
+'CubeSquare.Sharp.saving_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Sharp.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Sharp.recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Sharp.width_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeSharp/Table.lean  sha256 10fc16507781b47d2f97576e626f04352e62b93637d82b73cf596aef0e8564bd
+'CubeSquare.Sharp.gram' does not depend on any axioms
+'CubeSquare.Sharp.floor_le' does not depend on any axioms
+'CubeSquare.Sharp.tail_component' does not depend on any axioms
+CubeSharp/Local.lean  sha256 f7e16bce4f1996c694ea4e734370e99b90224ac0a77d8e144a8f0800d5901eb6
+'CubeSquare.Sharp.all_cubes' does not depend on any axioms
+'CubeSquare.Sharp.local_nonnegative' depends on axioms: [propext]
+CubeSharp/Trace.lean  sha256 7f1b0bd0946678c29495ba0d08ec0f535c1858cf4b087cbe05e1e52036bcd19b
+'CubeSquare.Sharp.strip_eq' depends on axioms: [propext, Quot.sound]
+'CubeSquare.Sharp.global_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Sharp.score_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeSharp/Quadratic.lean  sha256 736b30f3851d8fdc2ea5b622d758554c53b00d503ecf22277f36f26eb402d3a3
+'CubeSquare.Sharp.keep_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Sharp.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Sharp.edge_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeSharp/Energy.lean  sha256 e0f8612ac5c82871d11d69d69440b4abfc138a4d52857e043117697f11f853f9
+'CubeSquare.Sharp.bonus_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Sharp.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeSharp/Polynomial.lean  sha256 a38e5245115a5bf99af60de14eb681e97fe6f38ca549176342d7ec2a6686f302
+'CubeSquare.Sharp.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Sharp.third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Sharp.spare' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeSharp/Projection.lean  sha256 aaa2515f6b4a6763f612757a96369bc6b8c6f0051e2197427cdb0d527ce65ad3
+'CubeSquare.Sharp.full_bonus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Sharp.projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeSharp/Tangents.lean  sha256 4f72cbe5db5dcc64d603968839d68cd706d3831adf4d31b4bf1bfec5a6db0bff
+'CubeSquare.Sharp.integer_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Sharp.integer_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Sharp.total_reward' depends on axioms: [propext, Classical.choice, Quot.sound]
+CubeSharp/Answer.lean  sha256 196dd4cb0b9d4504fceea177b6efc6f9069e2875fcf8f52f32f7f6b1fd527783
+'CubeSquare.Sharp.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Sharp.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Sharp.fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Sharp.error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Sharp.asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Sharp.band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Sharp.all_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubeSquare.Sharp.limit_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. Rebuilt 11 modules and audited 36 declarations.

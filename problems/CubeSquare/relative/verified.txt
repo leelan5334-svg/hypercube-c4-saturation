@@ -1,0 +1,7 @@
+Weights SHA-256 9e61059134127133e2524585b427ee16aeb76ed55869ef640eab3cc461e41e0b.
+Target theta <= 59841/100000.
+PASS. 2902 square-free masks and 10487 labelled support choices. 99 face prices.
+Squared norm bound for edge flags 40007382765901/20000000000000. Nonempty minimum after clearing denominators 239363993684.
+PASS. All dihedral alignments agree on 567314 rooted flag pairs. Squared norm bound 178734880010223/100000000000000.
+PASS. 42655632 explicit triples after reducing only the bottom face, 1226436381 labelled four-cubes represented.
+Minimum nonempty numerator 53817227463 at 0, 31, 3.

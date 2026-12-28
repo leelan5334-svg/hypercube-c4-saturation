@@ -1,0 +1,25 @@
+d= 3  blocks=(1, 1, 1)  perfect  spokes=    3  initial=    3  final=    9  extra=   0  extra_max=0
+d= 4  blocks=(1, 1, 1)  perfect  spokes=    6  initial=    8  final=   22  extra=   1  extra_max=1
+d= 5  blocks=(1, 1, 1)  perfect  spokes=   12  initial=   18  final=   51  extra=   3  extra_max=1
+d= 5  blocks=(1, 1, 3)  perfect  spokes=   18  initial=   24  final=   51  extra=   3  extra_max=2
+d= 6  blocks=(1, 1, 3)  perfect  spokes=   36  initial=   55  final=  117  extra=   8  extra_max=2
+d= 7  blocks=(1, 1, 3)  perfect  spokes=   72  initial=  124  final=  262  extra=  18  extra_max=2
+d= 7  blocks=(3, 1, 3)  perfect  spokes=  108  initial=  156  final=  255  extra=  18  extra_max=2
+d= 8  blocks=(3, 1, 3)  perfect  spokes=  216  initial=  342  final=  559  extra=  34  extra_max=2
+d= 9  blocks=(3, 1, 3)  perfect  spokes=  432  initial=  744  final= 1223  extra=  82  extra_max=2
+d= 9  blocks=(3, 3, 3)  perfect  spokes=  648  initial=  864  final= 1165  extra=  81  extra_max=2
+d=10  blocks=(3, 3, 3)  perfect  spokes= 1296  initial= 1836  final= 2510  extra= 180  extra_max=2
+d=11  blocks=(3, 3, 3)  perfect  spokes= 2592  initial= 3888  final= 5310  extra= 345  extra_max=2
+d=13  blocks=(7, 3, 3)  perfect  spokes=12096  initial=18048  final=22786  extra=1581  extra_max=2
+d= 6  blocks=(2, 2, 2)  general  spokes=   24  initial=   28  final=  118  extra=   4  extra_max=1
+d= 7  blocks=(2, 1, 4)  general  spokes=   66  initial=   90  final=  262  extra=  12  extra_max=2
+d= 8  blocks=(2, 2, 3)  general  spokes=  120  initial=  176  final=  580  extra=  31  extra_max=2
+d= 9  blocks=(3, 3, 2)  general  spokes=  120  initial=  232  final= 1280  extra=  41  extra_max=2
+d=10  blocks=(2, 4, 4)  general  spokes=  462  initial=  782  final= 2758  extra= 135  extra_max=2
+d=11  blocks=(3, 4, 3)  general  spokes= 1200  initial= 2150  final= 5792  extra= 296  extra_max=2
+d=12  blocks=(2, 5, 3)  general  spokes= 1728  initial= 3040  final=12620  extra= 444  extra_max=3
+d=12  blocks=(5, 2, 5)  general  spokes= 2052  initial= 3550  final=12662  extra= 634  extra_max=4
+d=13  blocks=(4, 3, 4)  general  spokes= 3240  initial= 7020  final=26890  extra=1049  extra_max=3
+PASS. 22 saturated examples checked by face enumeration. 185 degree cutoffs, 362010 oriented witnesses.
+PASS. The explicit upper estimate is at most 11/2 for every d from 765 to 100000.
+Tests are supplementary. No minimum or convergence claim follows from finite enumeration.

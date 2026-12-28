@@ -1,0 +1,8 @@
+PASS. Six-face inclusion-exclusion and optional marks, no graph enumeration. All three native histograms agree by edge count.
+Totals for graphs, binary supports, coloured supports and marked base cases [2902, 10487, 1375665, 2595622].
+PASS. Nine rational quadratic bounds cover the entire t interval. Least scaled margin 3887703195034878838719/1642601510110625000000000000.
+REJECT as expected. Replacing g by 4.11 in these SAME eight lines fails at f=1/220, t=141/250, by 162938028703283/119900000000000000.
+REJECT as expected. check_dense.py, corrupted coefficient. ValueError: ('negative', 0, 31, (2, 2, 2, 2, 2, 2, 2, 2), -3560343276)
+REJECT as expected. check_dense_pairs.py, corrupted coefficient. ArithmeticError: (0, (1, 2, 1, 2), (2, 1, 2, 1), (0, 0, 0, 1), (1, 1, 1, 0), (1, 1, 1, 1), -724212672)
+REJECT as expected. check_dense.py, corrupted norm. ValueError: ('norm cap', 1000074029283247294, 100000000000000)
+REJECT as expected. check_dense.py, corrupted envelope. ValueError: ('uncovered point', Fraction(0, 1), Fraction(-147864296949000430076209, 25000000000000000000000000))

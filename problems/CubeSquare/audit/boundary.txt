@@ -1,0 +1,4 @@
+f=20582416177/4540000000000, t=56383/100000. Lines 1 and 2 attain the maximum 20887505471243/25000000000000.
+LHS minus required RHS at 4.10758 is 23668078111803953/4361700000000000000000 > 0.
+LHS minus required RHS at 4.10759 is -924494998196047/4361700000000000000000 < 0.
+The supplied lines do not imply 4.10759 by this envelope. This is not a graph counterexample.

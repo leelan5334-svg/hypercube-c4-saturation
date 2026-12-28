@@ -1,0 +1,4 @@
+primary: 31573 rows, 22 empty-mask vertex orbits, zero dot and nontrivial price coefficients on each. All-low and all-high included.
+certificate: 32902 rows, 22 empty-mask vertex orbits, zero dot and nontrivial price coefficients on each. All-low and all-high included.
+Repaired discovery experiment cent-v2-1-1.npz: 4.047544726, smallest numerical residual 0. Discovery only.
+Repaired discovery experiment bridge-v2-3-1-1.npz: 4.073445970, smallest numerical residual 0. Discovery only.

@@ -1,0 +1,8 @@
+audit/intdata.hpp SHA-256 b8f4a9ada4f6c0023fc95d2f292dabf9a5c1290a9db1fc8ba715616e32ee5bb0.
+audit/torus.cpp SHA-256 636ff194d1dac67685ff7730662b24e3f64eb1f2945ca565bc02087364a75314.
+relative/weights.json SHA-256 9e61059134127133e2524585b427ee16aeb76ed55869ef640eab3cc461e41e0b.
+Inclusion-exclusion from all 2^24 face subsets gives 1226436381 square-free edge sets.
+All 2902 labelled facet prices and 567314 ordered extension pairs reconstructed from the vectors.
+PASS. No symmetry reduction. All 1226436381 labelled square-free edge sets scored. Histogram agrees with inclusion-exclusion, coefficient by coefficient.
+Nonempty minimum 53817227463 at row/column indices 7 and 2160.
+By edge count 0=1 1=32 2=496 3=4960 4=35936 5=200704 6=897120 7=3287328 8=10029480 9=25723136 10=55739072 11=102159936 12=157982000 13=204855968 14=220449792 15=193877952 16=136352716 17=74390848 18=30170096 19=8558976 20=1553936 21=158144 22=7552 23=192 24=8

@@ -1,0 +1,110 @@
+from cross import *
+import centers as ce
+def rawproj(canon,all_low=False):
+    stat=[];ln=[]
+    for H,d,R,m,z,tag in ce.candidates(1,all_low=all_low):
+        stat.append(z)
+        ff=[]
+        for v in DIR:
+            j,k=[a for a in DIR if a!=v]
+            for x in (0,v):
+                cy=(x,x^j,x^j^k,x^k)
+                mark=[(2-R[y^v]) if H[y] and not H[y^v] and (d[y]&v) else 0 for y in cy]
+                edges=[int(bool((m>>ce.eid[y,(j if num%2==0 else k)|v])&1) and H[y] and H[cy[(num+1)%4]]) for num,y in enumerate(cy)]
+                assert all(not val or (mark[t] and mark[(t+1)%4]) for t,val in enumerate(edges))
+                sig=sum((3**num)*c for num,c in enumerate(mark))
+                mask=sum((1<<num)*u for num,u in enumerate(edges))
+                ff.append(canon[mask,sig])
+        ln.append(ff)
+    return np.array(stat),np.array(ln)
+def makedata(mode):
+    canon,raw=can_square()
+    data=data3()
+    L,br,starts,nvars,fat=data
+    Y=marks(data,canon,len(raw))
+    mats=[]
+    blocks,codes,meta,mass=flags3(1)
+    for zz,inds in enumerate([(0,1,2),(3,4,5),(6,7)]):
+        R,n=project(codes[zz],mode)
+        for k in inds:mats.append((int(n),fat[:,starts[k]:starts[k+1]]@sp.csr_matrix(R)))
+    D=blocks[0];idx=L[:,0]
+    bits=np.array(list(codes[0]),dtype=float)
+    W=(1-bits[:,3])*(1-bits[:,4]);J=np.ones(len(W));JJ=pair(J,J)
+    s=.375
+    Q=JJ/s-pair(W,J)/(2*s*s)+pair(W-s*J,W-s*J)/(2*s*s)
+    def prod(A,Z):return np.einsum('ijk,jk->i',A,Z)
+    count=D.sum(axis=(1,2))
+    cost=(mass+prod(D,Q))[idx]
+    P,E=br.T
+    Delta2=mass[idx]-P-2*(count[idx]-E)
+    Delta3=3*E-P
+    a=np.array([count[idx],-Delta2,-Delta3,-cost]).T
+    return L,raw,Y,mats,a
+def rawdata(mode):
+    p=folder/('cent-link-isolates-v2.npz' if mode==2 else 'cent-link-v2.npz')
+    canon,raw=can_square()
+    st,meta,codes,mats=ce.make(1,mode)
+    if p.is_file():ln=np.load(p)['ln']
+    else:
+        st0,ln=rawproj(canon,mode==2);assert np.array_equal(st,st0)
+        np.savez(p,ln=ln)
+    n=len(st)
+    A=sp.coo_matrix((np.ones(n*6),(np.repeat(np.arange(n),6),ln.ravel())),shape=(n,len(raw))).tocsr()
+    A*=2
+    assert np.allclose(A@np.array([x.bit_count() for x,y in raw]),2*st[:,3])
+    return st,meta,mats,A
+def run(mode=3,other=3,limit=35,extra=0,tol=8e-6):
+    t0=perf_counter()
+    mode=int(mode);other=int(other)
+    L,raw,Y,mats,a=makedata(mode)
+    n=len(L)
+    st,meta,omats,A=rawdata(other)
+    m=len(st)
+    I=np.arange(len(raw))[1:]
+    lhs0=sp.hstack([a,Y[:,I]],format='csr')
+    lhs1=sp.hstack([np.c_[np.zeros((m,3)),st[:,0]],-A[:,I]],format='csr')
+    lhs=sp.vstack((lhs0,lhs1),format='csr')
+    rhs=np.r_[np.zeros(n),st[:,0]]
+    mats=[(t,sp.vstack((b,sp.csr_matrix((m,b.shape[1]))),format='csr')) for t,b in mats]+[(t,sp.vstack((sp.csr_matrix((n,b.shape[1])),b),format='csr')) for t,b in omats]
+    lb=[(0,8),(0,4),(0,1),(0,1)]+[(None,None)]*len(I)
+    conds=[]
+    if extra:
+        C=active_patterns(*can_square())[:,I]
+        lhs=sp.hstack((lhs,sp.vstack([Y[:,I],sp.csr_matrix((m,len(I)))])),format='csr')
+        lb+=[(-2,2) if q else (0,0) for q,r in list(raw)[1:]]
+        conds=[(np.r_[np.zeros(4+len(I)),-q],0.) for q in C]
+    joint=sp.hstack([sp.csr_matrix(lhs),*[b for t,b in mats]],format='csr')
+    rng=np.random.default_rng(47)
+    active=np.zeros(n+m,bool);active[rng.choice(n+m,500,replace=False)]=True
+    active[np.unique(L[:,0],return_index=True)[1]]=True
+    active[np.unique(L[::-1,0],return_index=True)[1]*(-1)-1+n]=True
+    for zz,f in [(0,'cross-3'),(0,'new3-3'),(n,'cent-v2-1-1')]:
+        if not (folder/f'{f}.npz').is_file():continue
+        res=np.load(folder/f'{f}.npz')
+        active[zz+res['ix'][res['w']>1e-7]]=True
+    warm=folder/'bridge-v2-3-3-0.npz'
+    if warm.is_file() and other!=2:
+        u=np.load(warm);active[u['ix'][u['w']>1e-7]]=True
+    full=folder/'bridge-v2-3-1-1.npz'
+    if full.is_file() and other!=2:
+        u=np.load(full);active[u['ix'][u['w']>1e-7]]=True
+    print('setup',joint.shape,np.count_nonzero(active),round(perf_counter()-t0,2),flush=True)
+    for it in range(int(limit)):
+        ix=np.flatnonzero(active)
+        lp,x,S,w=conelp([(t,y[ix]) for t,y in mats],lhs[ix].toarray(),rhs[ix],np.r_[1.,np.zeros(len(lb)-1)],lb,conds,
+                   dict(tol_gap_rel=3e-7,tol_feas=3e-7,tol_gap_abs=3e-7))
+        z=np.r_[x,*[svec(v) for v in S]]
+        cost=rhs-joint@z
+        neg=np.flatnonzero(cost<-tol);worst=cost.min()
+        print(it,str(lp.status),np.round(x[:4],7),len(ix),len(neg),round(worst,7),round(perf_counter()-t0,2),flush=True)
+        if not len(neg) or str(lp.status) not in ('Solved','AlmostSolved','InsufficientProgress'):break
+        if len(ix)>2350:
+            active[ix]=w>2e-7;active[ix[np.argpartition(cost[ix],630)[:630]]]=True
+        for chosen in [neg[neg<n],neg[neg>=n]]:
+            if len(chosen):
+                k=min(len(chosen),110)
+                active[chosen[np.argpartition(cost[chosen],k-1)[:k]]]=True
+    pp=ix<n
+    print('final',mode,other,x[:4],'K',w[~pp]@st[ix[~pp]-n,1],'S',w[~pp]@st[ix[~pp]-n,3],'norm',w[pp]@a[ix[pp],0],flush=True)
+    np.savez(folder/f'bridge-v2-{mode}-{other}-{int(extra)}.npz',ix=ix,x=x,w=w,cost=cost,**{f'X{k}':v for k,v in enumerate(S)})
+if __name__=='__main__':run(*map(float,sys.argv[1:]))

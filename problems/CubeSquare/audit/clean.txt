@@ -1,0 +1,21 @@
+Inputs copied to a fresh directory: 44. No cached logs or solver outputs copied as inputs.
+The old matrices used solely for negative controls live under audit/history.
+Reports were recomputed before being compared with the originals.
+PASS transfer/check_dense.py -> transfer/dense.txt UTF-8/LF SHA-256 fcaab96ec1922a72b9e80f8e17a64df01afe6c4f26c0101c21ce87803b338304.
+PASS transfer/check_dense_pairs.py -> transfer/dense-pairs.txt UTF-8/LF SHA-256 19b19ece4ce73c8852658bbfe38c94750518687a5e208357d0c404cd4e9fac3e.
+PASS coupled/check.py -> coupled/checked.txt UTF-8/LF SHA-256 c7559718d2757330ffbd982f641a4a2854e7fe66da27fed15a987a0b639ec6a7.
+PASS coupled/check_pairs.py -> coupled/pairs.txt UTF-8/LF SHA-256 5e100dc3d913abb33b86879701f0b17594ae05b41d05f505ef301738ebd89ca7.
+PASS coupled/diagonal.py -> coupled/diagonal.txt UTF-8/LF SHA-256 0ab6a8e92e0ad1277cf0ba8a0bdce16aa21ec2a034fb5641280ab4c945219127.
+PASS coupled/check_global.py -> coupled/global.txt UTF-8/LF SHA-256 5e2542f171d441bd390fc053d143caf6195a36fb7ebd934e2e6fa50920eca164.
+PASS relative/verify.py -> relative/verified.txt UTF-8/LF SHA-256 0df46b948085b97c33b7f26f84cb30698eab41326434c5b4ccf888d60d817fb4.
+PASS audit/run.py cubes -> audit/cubes.txt UTF-8/LF SHA-256 7f55e2fca2b843ae0b5454c607fd044cbfd34b987b1904cb237d8e466a7a0920.
+PASS audit/run.py torus -> audit/torus.txt UTF-8/LF SHA-256 940e0a23ef0f64f7dc504ac6feb776234905ca564cb4fb9594a3f385b7b00e61.
+PASS audit/empty_case.py -> audit/empty_case.txt UTF-8/LF SHA-256 6d13a1bb3b3162bcdcde000f49fd9378dfa6cfaa88e0dbcdf51ac3284016aa9f.
+PASS audit/adversarial.py -> audit/adversarial.txt UTF-8/LF SHA-256 67ea437a5616716493d0102d63785cdac9514b016617b986443f7e3bc8279052.
+PASS audit/aggregate.py -> audit/aggregate.txt UTF-8/LF SHA-256 72d68fb9451be69edc65e42de2d49a249373b51c0a855655b36cd898af54b089.
+PASS incidence/check_local.py -> incidence/local.txt UTF-8/LF SHA-256 a8915c507ae04fe6403d8220654e0c29dd61a329582f2700370e8590301efe4f.
+PASS incidence/check_pairs.py -> incidence/pairs.txt UTF-8/LF SHA-256 71177aef9993469d722f523a7cfec2b5901b1db19e8910e8142b24f4e273b33a.
+PASS incidence/check_global.py -> incidence/global.txt UTF-8/LF SHA-256 df7b5f1c1eeabce630a653b23260a0e500d06983d922601b65988795dd056529.
+PASS tools/blocks.py -> verification/blocks.txt UTF-8/LF SHA-256 5f2d3c0d3f0bbcef15e614f2839368973c11956b9348e9262352bfcb0cb781fb.
+PASS audit/lean_checks.py -> audit/lean.txt UTF-8/LF SHA-256 2a36416b86030444e038d4acd12b19f4cd672bd68a8c98ddd1b8574d0944e2a9.
+PASS. 17 reports recomputed and matched. All source and data input hashes unchanged.

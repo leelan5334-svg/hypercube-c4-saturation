@@ -1,0 +1,7 @@
+PASS. Projected cube, 417 end faces, 1375665 labelled configurations.
+By edge count {0: 6561, 1: 34992, 2: 101088, 3: 201600, 4: 294912, 5: 320256, 6: 249856, 7: 129024, 8: 35328, 9: 2048}.
+Minimum nontrivial numerator 80363868 at ((0, 0, 0, 0, 0, 0, 0, 1), (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), (0, 0, 0, 0, 0, 0)).
+Additional score per projected edge at least 115854421/3000000000000.
+PASS. Raw cube, 543 end faces, 2595622 labelled configurations.
+By edge count {0: 6561, 1: 43740, 2: 149202, 3: 335916, 4: 541017, 5: 635592, 6: 526372, 7: 279636, 8: 74250, 9: 3336}.
+Minimum nontrivial numerator 116359681 at ((0, 0, 0, 0, 0, 2, 0, 2), (0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0), (0, 0, 0, 0, 0, 0)).

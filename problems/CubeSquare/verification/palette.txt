@@ -1,0 +1,8 @@
+PASS. Verified multiplication in GF(3) and GF(27) by enumeration.
+q= 3  r=1  k=0  length=  4  colours=  3  all vertices=16
+q= 3  r=1  k=1  length=  8  colours=  6  all vertices=256
+q= 3  r=2  k=0  length= 16  colours=  9  all vertices=65536
+q= 3  r=2  k=2  length= 64  colours= 36  sampled vertices=34
+q= 3  r=3  k=1  length=104  colours= 54  sampled vertices=14
+q=27  r=2  k=0  length=896  colours=729  sampled vertices=5
+PASS. 1058800 single-bit perturbations. All tested open neighbourhoods see all colours.

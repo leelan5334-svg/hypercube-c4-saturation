@@ -1,0 +1,2 @@
+Raw. 543 labelled faces. Maximum diagonal cost per edge 2985474937019/1000000000000 at ('0000', '0001', 0).
+Projected. 417 labelled faces. Maximum diagonal cost per active vertex 1760034267187/500000000000 at ('0011', '0000', 0).
